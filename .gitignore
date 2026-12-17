@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+data/
+runs/
+predictions/
+snr235_astro/
+naomi_output/
+*.pth
+*.pt
+*.tif
+*.tiff
+*.mex*
